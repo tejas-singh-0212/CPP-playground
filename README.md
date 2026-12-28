@@ -118,6 +118,7 @@ CPP-playground/
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1732-find-the-highest-altitude](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1732-find-the-highest-altitude) |
 | [1872-stone-game-viii](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1872-stone-game-viii) |
+| [1901-find-a-peak-element-ii](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/tejas-singh-0212/CPP-playground/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tejas-singh-0212/CPP-playground/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/tejas-singh-0212/CPP-playground/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -290,6 +291,7 @@ CPP-playground/
 | [0073-set-matrix-zeroes](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0240-search-a-2d-matrix-ii) |
+| [1901-find-a-peak-element-ii](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1901-find-a-peak-element-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -361,6 +363,7 @@ CPP-playground/
 | [0875-koko-eating-bananas](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1901-find-a-peak-element-ii](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1901-find-a-peak-element-ii) |
 ## Binary Indexed Tree
 |  |
 | ------- |
