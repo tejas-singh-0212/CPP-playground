@@ -197,6 +197,7 @@ CPP-playground/
 | [1688-count-of-matches-in-tournament](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1688-count-of-matches-in-tournament) |
 | [1872-stone-game-viii](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1872-stone-game-viii) |
 | [2396-strictly-palindromic-number](https://github.com/tejas-singh-0212/CPP-playground/tree/master/2396-strictly-palindromic-number) |
+| [2769-find-the-maximum-achievable-number](https://github.com/tejas-singh-0212/CPP-playground/tree/master/2769-find-the-maximum-achievable-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/tejas-singh-0212/CPP-playground/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tejas-singh-0212/CPP-playground/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/tejas-singh-0212/CPP-playground/tree/master/3876-construct-uniform-parity-array-ii) |
