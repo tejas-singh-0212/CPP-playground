@@ -10,57 +10,6 @@ Welcome to **CPP Playground** 👋
 
 This repository contains my practice and implementations of **Data Structures and Algorithms (DSA)** in **C++**.
 
-The purpose of this repo is to:
-
-- Strengthen core programming concepts
-- Practice DSA topic-wise
-- Improve problem-solving skills
-- Track consistency and progress
-
----
-
-## 🗂️ Repository Structure
-
-```
-CPP-playground/
-├── Arrays/
-├── Basic Maths/
-├── Binary Search/
-├── Dynamic Programming/
-├── Hashing/
-├── Pair/
-├── Patterns/
-├── Queue/
-├── Recursion/
-├── Sorting/
-├── Stack/
-└── README.md
-```
-
----
-
-## 🛠️ Tech Stack
-
-- **Language:** C++
-- **Compiler:** g++
-- **Concepts Used:** STL, Recursion, OOP (where applicable)
-
----
-
-## 📖 Topics Covered
-
-- **Arrays**
-- **Basic Maths**
-- **Binary Search**
-- **Dynamic Programming**
-- **Hashing**
-- **Pair**
-- **Patterns**
-- **Queue**
-- **Recursion**
-- **Sorting**
-- **Stack**
-
 ---
 <!---LeetCode Topics Start-->
 # LeetCode Topics
