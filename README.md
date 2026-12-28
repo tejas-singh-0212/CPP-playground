@@ -420,6 +420,7 @@ CPP-playground/
 ## Database
 |  |
 | ------- |
+| [0595-big-countries](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1757-recyclable-and-low-fat-products) |
 ## Enumeration
 |  |
