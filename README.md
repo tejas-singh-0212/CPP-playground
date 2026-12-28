@@ -349,6 +349,7 @@ CPP-playground/
 | [0268-missing-number](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0493-reverse-pairs) |
 | [0633-sum-of-square-numbers](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0633-sum-of-square-numbers) |
@@ -426,4 +427,8 @@ CPP-playground/
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0292-nim-game) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
