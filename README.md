@@ -237,6 +237,7 @@ This repository contains my practice and implementations of **Data Structures an
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0020-valid-parentheses) |
+| [0144-binary-tree-preorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0144-binary-tree-preorder-traversal) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 ## Matrix
 |  |
@@ -402,4 +403,16 @@ This repository contains my practice and implementations of **Data Structures an
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0374-guess-number-higher-or-lower) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0144-binary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
