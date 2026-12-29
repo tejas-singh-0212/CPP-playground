@@ -171,6 +171,7 @@ This repository contains my practice and implementations of **Data Structures an
 | [1021-remove-outermost-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1768-merge-strings-alternately) |
 ## Recursion
 |  |
@@ -243,6 +244,7 @@ This repository contains my practice and implementations of **Data Structures an
 | [0145-binary-tree-postorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0145-binary-tree-postorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Matrix
 |  |
 | ------- |
@@ -379,6 +381,7 @@ This repository contains my practice and implementations of **Data Structures an
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Database
 |  |
 | ------- |
