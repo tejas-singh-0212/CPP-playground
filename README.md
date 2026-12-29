@@ -240,6 +240,7 @@ This repository contains my practice and implementations of **Data Structures an
 | [0020-valid-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0145-binary-tree-postorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/tejas-singh-0212/CPP-playground/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 ## Matrix
@@ -412,14 +413,17 @@ This repository contains my practice and implementations of **Data Structures an
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/tejas-singh-0212/CPP-playground/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
